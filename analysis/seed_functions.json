@@ -1,0 +1,187 @@
+[
+ {
+  "start": "0x00013CB2",
+  "note": "code in a gap (scan_gaps.py)",
+  "observed": true
+ },
+ {
+  "start": "0x0001640E",
+  "note": "code in a gap (scan_gaps.py)",
+  "observed": true
+ },
+ {
+  "start": "0x00016846",
+  "note": "CRT thread notification routine (stored at 0xAFA15C by 0x16094, called on thread create/ex (NFL 2K5 twin of 0x16856)",
+  "observed": true
+ },
+ {
+  "start": "0x0001F4C3",
+  "note": "code in a gap (scan_gaps.py)",
+  "observed": true
+ },
+ {
+  "start": "0x0003BE00",
+  "note": "code in a gap (scan_gaps.py)",
+  "observed": true
+ },
+ {
+  "start": "0x0004B740",
+  "note": "callback: 0x4A950 / 0x4AA20 pass it in ecx (mov ecx, 0x4A790); gap scan 2026-12-21 (NFL 2K5 twin of 0x4A790)",
+  "observed": true
+ },
+ {
+  "start": "0x0004BCE0",
+  "note": "code in a gap (scan_gaps.py)",
+  "observed": true
+ },
+ {
+  "start": "0x00057F20",
+  "note": "callback stored at 57FB3; unresolved call in a match",
+  "observed": true
+ },
+ {
+  "start": "0x00081880",
+  "note": "code in a gap (scan_gaps.py)",
+  "observed": true
+ },
+ {
+  "start": "0x000BF8F0",
+  "note": "code in a gap (scan_gaps.py)",
+  "observed": true
+ },
+ {
+  "start": "0x000E5AF0",
+  "note": "callback given as an operand (seed_sweep.py)",
+  "observed": true
+ },
+ {
+  "start": "0x000FD8C0",
+  "note": "function after a jump table, merged into the previous one; address taken by code (scan_tai (NFL 2K5 twin of 0x123B20)",
+  "observed": true
+ },
+ {
+  "start": "0x0029B950",
+  "note": "code in a gap (scan_gaps.py)",
+  "observed": true
+ },
+ {
+  "start": "0x0029BA50",
+  "note": "code in a gap (scan_gaps.py)",
+  "observed": true
+ },
+ {
+  "start": "0x0031DCB8",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine: pointer in the tables at 0xAF114A..0xAF11E6, reac (NFL 2K5 twin of 0x375908)",
+  "observed": true
+ },
+ {
+  "start": "0x0031DCD1",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine: pointer in the tables at 0xAF114A..0xAF11E6, reac (NFL 2K5 twin of 0x375921)",
+  "observed": true
+ },
+ {
+  "start": "0x0031DD0A",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine: pointer in the tables at 0xAF114A..0xAF11E6, reac (NFL 2K5 twin of 0x37595A)",
+  "observed": true
+ },
+ {
+  "start": "0x0031DD2C",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine: pointer in the tables at 0xAF114A..0xAF11E6, reac (NFL 2K5 twin of 0x37597C)",
+  "observed": true
+ },
+ {
+  "start": "0x0031DD39",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine (NFL 2K5 twin of 0x375989)",
+  "observed": true
+ },
+ {
+  "start": "0x0031DD59",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine: pointer in the tables at 0xAF114A..0xAF11E6, reac (NFL 2K5 twin of 0x3759A9)",
+  "observed": true
+ },
+ {
+  "start": "0x0031E045",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine: pointer in the tables at 0xAF114A..0xAF11E6, reac (NFL 2K5 twin of 0x375C95)",
+  "observed": true
+ },
+ {
+  "start": "0x0031E175",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine: pointer in the tables at 0xAF114A..0xAF11E6, reac (NFL 2K5 twin of 0x375DC5)",
+  "observed": true
+ },
+ {
+  "start": "0x0031E328",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine (NFL 2K5 twin of 0x375F78)",
+  "observed": true
+ },
+ {
+  "start": "0x0031E33E",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine: pointer in the tables at 0xAF114A..0xAF11E6, reac (NFL 2K5 twin of 0x375F8E)",
+  "observed": true
+ },
+ {
+  "start": "0x00380C90",
+  "note": "callback given as an operand (seed_sweep.py)",
+  "observed": true
+ },
+ {
+  "start": "0x00387D00",
+  "note": "code in a gap (scan_gaps.py)",
+  "observed": true
+ },
+ {
+  "start": "0x003C50DF",
+  "note": "CRT _beginthread start routine pushed at 0x41BC48; swallowed by 0x41BB75 (ends in ExitThre (NFL 2K5 twin of 0x41BB7F)",
+  "observed": true
+ },
+ {
+  "start": "0x003F428B",
+  "note": "CRT initializer table at 0xA69994 (C++ static init) (NFL 2K5 twin of 0x44AD2B)",
+  "observed": true
+ },
+ {
+  "start": "0x003F4296",
+  "note": "CRT initializer table (NFL 2K5 twin of 0x44AD36)",
+  "observed": true
+ },
+ {
+  "start": "0x003F7D30",
+  "note": "CRT initializer table (NFL 2K5 twin of 0x44E7D0)",
+  "observed": true
+ },
+ {
+  "start": "0x003F7D3B",
+  "note": "CRT initializer table (NFL 2K5 twin of 0x44E7DB)",
+  "observed": true
+ },
+ {
+  "start": "0x0044B7B2",
+  "note": "CRT initializer table at 0xA699B8 (NFL 2K5 twin of 0x4A21A5)",
+  "observed": true
+ },
+ {
+  "start": "0x0045515F",
+  "note": "CRT initializer table at 0xA699E0 (NFL 2K5 twin of 0x4ABB52)",
+  "observed": true
+ },
+ {
+  "start": "0x00483E00",
+  "note": "XPP device-type table at 0x4DA5AC (controller driver) (NFL 2K5 twin of 0x4DA7E0)",
+  "observed": true
+ },
+ {
+  "start": "0x0048512D",
+  "note": "CRT initializer table (NFL 2K5 twin of 0x4DBB0D)",
+  "observed": true
+ },
+ {
+  "start": "0x0048D051",
+  "note": "CRT initializer table (NFL 2K5 twin of 0x4E3A31)",
+  "observed": true
+ },
+ {
+  "start": "0x0048D081",
+  "note": "CRT initializer table (NFL 2K5 twin of 0x4E3A61)",
+  "observed": true
+ }
+]
